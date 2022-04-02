@@ -1,3 +1,2 @@
-1. Get a compatible launcher (for now only [PolyMC](https://polymc.org/download/) is supported)
-2. Install fabric using this tutorial https://github.com/babric/polymc-instance#usage
-3. Download MojangFix
+1. Install babric from https://babric.github.io/use/installer or [poylmc/multimc instance](https://github.com/babric/polymc-instance)
+2. Download MojangFix from [modrinth](https://modrinth.com/mod/mojangfix) or [github releases](https://github.com/js6pak/mojangfix/releases)
